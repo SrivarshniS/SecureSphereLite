@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:lucide_icons/lucide_icons.dart';
 import '../security_provider.dart';
-import '../models.dart';
 
 class AccessRequestsScreen extends StatelessWidget {
   const AccessRequestsScreen({super.key});
